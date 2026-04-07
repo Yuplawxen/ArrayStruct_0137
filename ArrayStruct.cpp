@@ -27,7 +27,16 @@ int main()
     cin >> datamu [4];
     cout << endl;
 
-   
+    //Menampilkan data dengan perintah satu persatu 
+    cout << "data pertama = "<< datamu[0] << endl;
+    cout << "data kedua =   "<< datamu [1] << endl;
+    cout << "data ketiga =  "<< datamu [2] << endl;
+    cout << "data kermpat = "<< datamu [3] << endl;
+    cout << "data kelima ="  << datamu [4]<< endl;
+    cout << endl;
+
+    cout << "input array menggunakan for "<< endl;
+    
    
     
 }

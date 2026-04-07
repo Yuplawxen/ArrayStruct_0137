@@ -10,7 +10,10 @@ int main()
 
     //cara akses (membaca atau menggambil isi array)
     cout << "isi data kedua :" << dataku[1] << endl;
-    
+    //mengisi array 
+    dataku[1] = 200;
+    cout << "isi data kedua setelah di ubah " << dataku[1] << endl;
+
     
     
 

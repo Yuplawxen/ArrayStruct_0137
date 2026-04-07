@@ -36,7 +36,15 @@ int main()
     cout << endl;
 
     cout << "input array menggunakan for "<< endl;
-    
+    //mengisi data melalui perulangan 
+    for ( int i=0;i <=4 ;i++)
+    {
+        cout << "isikan data ke-" << (i + 1) << " :";
+        cin >> datamu [i];
+    }
+    cout<<endl;
+
+    cout << " tampil data array menggunakan for "<< endl;
    
     
 }

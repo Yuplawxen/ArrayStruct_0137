@@ -9,3 +9,8 @@ struct orang
 };
 
 int main ()
+{
+    //deklarasi variable 
+    orang mhs;
+   
+}

@@ -45,6 +45,10 @@ int main()
     cout<<endl;
 
     cout << " tampil data array menggunakan for "<< endl;
-   
-    
+    //menampilkan data dengan perulangan 
+    for ( int i = 0 ; i <= 4 ; i++ )
+    {
+        cout << " data ke- "<< (i + 1)<< " : " << datamu [i] <<endl;
+
+    }
 }
